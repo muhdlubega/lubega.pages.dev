@@ -3,7 +3,7 @@ import { motion, useMotionValue, useMotionValueEvent, useReducedMotion, useSprin
 import { experiences } from "../constants";
 
 // Completed milestones run oldest to newest, with the ongoing role last.
-const journey = [1, 7, 2, 3, 4, 6, 8].map((id) => experiences.find((entry) => entry.id === id));
+const journey = [1, 2, 3, 5, 6, 7, 8, 4].map((id) => experiences.find((entry) => entry.id === id));
 
 export default function ExperienceTimeline() {
   const track = useRef(null);

@@ -30,78 +30,39 @@ export const skills = [
 export const experiences = [
   {
     id: 1,
-    title: "CS50’s Introduction to Computer Science",
-    company_name: "Harvard edX",
-    date: "July 2022 - December 2022",
-    points: [
-      "Completed the introductory course to learn about the basics of programming via HTML, C and Python and venturing deeper via languages/frameworks such as Javascript, SQL and React.",
-    ],
+    title: "BSc Mechanical Engineering (Energietechnik)", company_name: "Hochschule Zittau/Görlitz, Germany", date: "October 2018 - April 2022",
+    points: ["Completed a Bachelor of Science in Mechanical Engineering with a specialization in energy engineering."],
   },
   {
     id: 2,
-    title: "BeSquare Graduate Trainee Programme",
-    company_name: "Deriv",
-    date: "March 2023 - July 2023",
-    points: [
-      "Gained comprehensive exposure to frontend, mobile, backend, QA, and UI/UX design modules. Worked collaboratively on multidisciplinary teams to deliver functional full-stack prototypes.",
-      "Winner of the Mobile Development Hackathon and Product Design Competition; Runner-up in Frontend Hackathon.",
-    ],
+    title: "CS50’s Introduction to Computer Science", company_name: "Harvard edX", date: "December 2022",
+    points: ["Completed foundations in algorithms, data structures, C, Python, SQL, JavaScript and web development.", "Learned to reason about computational complexity, memory, data structures and systematic problem solving while building complete software projects."],
   },
   {
     id: 3,
-    title: "GCPBoleh Season 6",
-    company_name: "Google",
-    date: "April 2024 - May 2024",
-    points: [
-      "Completed GCPBoleh Season 6, an online self-study program by Google Cloud for developers in Malaysia.",
-      "Learned about the basics in utilizing Google Cloud, integrating tools like Terraform, Kubernetes, and PostgreSQL, and incorporating AI/ML through the Gemini API.",
-      "Earned a total of 14 badges with 6 skill badges.",
-    ],
+    title: "BeSquare Graduate Trainee Programme", company_name: "Deriv", date: "March 2023 - July 2023",
+    points: ["Completed multidisciplinary training across frontend, backend, mobile, QA and UI/UX development.", "Built foundations in software architecture, APIs, testing, agile development and production engineering practices."],
   },
   {
     id: 4,
-    title: "Javascript Foundations Professional Certificate",
-    company_name: "Mozilla Developer Network",
-    date: "June 2024",
-    points: [
-      "Awarded the professional certificate from Mozilla for JavaScript foundations in LinkedIn Learning after completing the learning path and scoring 98% in the assessment exam.",
-    ],
+    title: "Frontend Developer", company_name: "Deriv", date: "August 2023 - Present",
+    points: ["Built and maintained cashier, wallet, portfolio and trading experiences using React, TypeScript and OutSystems for more than 3 million global users.", "Established a spec-driven, AI-assisted implementation workflow for the Trader’s View rework, improving rollout speed by over 200% with Claude, Cursor and OpenAI Codex.", "Implemented i18n and RTL support across 21+ languages.", "Reduced the wallet repository bundle size by 74% through caching, request deduplication, reusable components and build optimizations.", "Delivered multi-currency transfers, conversions, P2P, payment agents, deposits and withdrawals while maintaining 85%+ unit-test coverage.", "Integrated high-precision financial calculations, standardized validation and AI-driven E2E testing with Octomind, Testim and Cypress.io."],
   },
   {
-    id: 6,
-    title: "GCPBoleh Season 7",
-    company_name: "Google",
-    date: "August 2025",
-    points: [
-      "Completed GCPBoleh Season 7, an online self-study program by Google Cloud for developers in Malaysia.",
-      "Delved into the basic skills in Generative AI, BigQuery, Vertex AI, TensorFlow, Cloud Security, and Infrastructure Modernization",
-      "Earned a total of 8 badges with 5 skill badges.",
-    ],
+    id: 5, title: "JavaScript Foundations Professional Certificate", company_name: "Mozilla Developer Network", date: "June 2024",
+    points: ["Earned the professional certificate covering modern JavaScript foundations and application development.", "Strengthened practical understanding of closures, asynchronous programming, modules, object-oriented patterns, browser APIs and reliable JavaScript application structure."],
   },
   {
-    id: 7,
-    title: "Professional Certificate in Computer Science for Artificial Intelligence",
-    company_name: "Harvard Online",
-    date: "August 2022 - November 2022",
-    points: ["Completed the CS50: Introduction to Computer Science and CS50’s Introduction to Artificial Intelligence with Python courses.",
-      "Delved into the basics of artificial intelligence principles, how to use AI in Python programs and design intelligent systems.",
-      "Awarded the professional cerificate upon completion of all the projects, courses and modules."
-    ],
+    id: 6, title: "CS50’s Introduction to Artificial Intelligence with Python", company_name: "Harvard edX", date: "November 2025",
+    points: ["Completed practical study in search, knowledge representation, uncertainty, optimization, machine learning and neural networks.", "Learned to implement intelligent systems in Python using graph search, probabilistic inference, classification, reinforcement learning and natural-language processing techniques."],
   },
   {
-    id: 8,
-    title: "Frontend Developer",
-    company_name: "Deriv",
-    date: "August 2023 - Present",
-    points: [
-      "Set up and maintain the spec-driven implementation of the AI rework of the entire Trader’s View platform, improving rollout speed by over 200%.",
-      " Maintained and enhanced cashier and payment systems for global web applications built with React and TypeScript.",
-      "Collaborated with backend, design, and QA teams across multiple regions to develop features and improve architecture in a large-scale monorepo environment.",
-      "Increased unit test coverage to over 80% using Jest and supported Cypress.io E2E automation.",
-      "Optimized wallet package performance, reducing bundle load size by 74% for faster, more efficient delivery.",
-      "Implemented i18n and RTL support for 21 languages, significantly improving accessibility and user reach.",
-      "Contributed to the company’s low-code platform redesign using Outsystems, improving maintainability and feature rollout speed.",
-    ],
+    id: 7, title: "Computer Science for Artificial Intelligence", company_name: "Harvard edX", date: "November 2025",
+    points: ["Earned the professional certificate combining CS50 and CS50 AI coursework.", "Connected core computer-science principles with practical AI techniques to design, implement and evaluate end-to-end intelligent applications."],
+  },
+  {
+    id: 8, title: "Associate Developer (ODC)", company_name: "OutSystems", date: "February 2026",
+    points: ["Earned the OutSystems Associate Developer certification.", "Learned to model data, build reactive interfaces, integrate APIs, implement application logic and follow maintainable low-code architecture patterns."],
   },
 ];
 
