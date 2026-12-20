@@ -40,7 +40,7 @@ const About = () => {
         </p>
         <p>
           I am <strong>Full-stack Web Developer</strong> with hands-on experience designing, building, and optimizing dynamic web
-          applications. Skilled in both front-end and back-end technologies including React, TypeScript, Node.js, SQL,
+          applications. Skilled in both front-end and back-end technologies including React, TypeScript, Go, Node.js, SQL,
           and Docker. Passionate about crafting high-quality, scalable, and interactive digital experiences that balance
           innovation, usability, and performance. Recognized for strong problem-solving skills, cross-functional
           collaboration, and continuous learning in modern web ecosystems.

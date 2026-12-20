@@ -104,7 +104,7 @@ const App = () => {
         <motion.div className="hero-copy" initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9 }}>
           <p className="eyebrow"><span className="live-dot" /> AI SYSTEMS / FULL-STACK ENGINEERING</p>
           <h1>Building software<br />that <em>thinks</em><br />and ships.</h1>
-          <p className="hero-intro">I’m Muhammad Lubega Bin Siraje, a frontend developer with 3+ years of experience building global financial platforms and AI-enabled full-stack systems.</p>
+          <p className="hero-intro">I’m Muhammad Lubega Bin Siraje, a full-stack developer with 3+ years of experience building production financial platforms used by millions worldwide, across React, TypeScript, Go and microservices, with strong expertise in AI-enabled engineering.</p>
           <div className="hero-actions"><a className="primary-button hero-primary" href="#projects">Explore projects <FaArrowRight /></a><a className="ghost-button" href="/MuhammadLubega.pdf" download>Résumé <FiDownload /></a></div>
         </motion.div>
         <div className="hero-sidecopy"><span>BASED IN MALAYSIA</span><span>SCROLL TO ENTER ↓</span></div>
@@ -114,13 +114,13 @@ const App = () => {
       <section id="about" className="about section-shell content-layer">
         <SectionTitle index="01" eyebrow="PROFILE / OPERATING PRINCIPLES" title={<>Engineer across the<br /><em>whole intelligence stack.</em></>} />
         <div className="about-layout">
-          <motion.div className="about-statement" {...reveal}><p>I build production financial experiences used by millions of people worldwide, with a strong focus on AI-enabled full-stack development.</p><p className="muted">My work spans backend integration, automation, agentic workflows, RAG systems and spec-driven engineering, with hands-on use of AI to improve delivery, code quality, testing and developer productivity.</p></motion.div>
+          <motion.div className="about-statement" {...reveal}><p>I build production financial experiences used by millions of people worldwide, with a strong focus on AI-enabled full-stack development.</p><p className="muted">My work spans frontend and backend engineering, Go microservices, API performance and security, agentic workflows, RAG systems and spec-driven engineering, with hands-on use of AI to improve delivery, code quality, testing and developer productivity.</p></motion.div>
           <motion.div className="capability-grid" {...reveal}>{[
-            ["01", "AI engineering", "Agents, RAG, multimodal systems, evaluations and provider abstraction."], ["02", "Product frontend", "React, Next.js, TypeScript, interaction systems and accessible UI."], ["03", "Cloud backend", "Node.js, Hono, SQL, queues, storage, APIs and auth boundaries."], ["04", "Delivery", "Testing, security, observability, Docker and Cloudflare infrastructure."],
+            ["01", "AI engineering", "Agents, RAG, multimodal systems, evaluations and provider abstraction."], ["02", "Product frontend", "React, Next.js, TypeScript, interaction systems and accessible UI."], ["03", "Cloud backend", "Go microservices, Hono, FastAPI, SQL, queues, storage, APIs and auth boundaries."], ["04", "Delivery", "Testing, security, observability, Docker and Cloudflare infrastructure."],
           ].map(([number, title, copy]) => <div className="capability" key={title}><span>{number}</span><h3>{title}</h3><p>{copy}</p></div>)}</motion.div>
         </div>
         <motion.h3 className="achievements-title" {...reveal}>Professional achievements</motion.h3>
-        <motion.div className="experience-strip" {...reveal}><div><span className="metric">3M+</span><p>global users supported</p></div><div><span className="metric">21+</span><p>languages supported with i18n + RTL</p></div><div><span className="metric">85%+</span><p>unit-test coverage maintained</p></div><div><span className="metric">200%+</span><p>increase in development rollout speed</p></div></motion.div>
+        <motion.div className="experience-strip" {...reveal}><div><span className="metric">3M+</span><p>global users supported</p></div><div><span className="metric">50+</span><p>languages supported with i18n + RTL</p></div><div><span className="metric">63%</span><p>API latency reduction (1.2s to 440ms)</p></div><div><span className="metric">200%+</span><p>increase in development rollout speed</p></div></motion.div>
         <ExperienceTimeline />
       </section>
 
